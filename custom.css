@@ -150,6 +150,17 @@ p {
     margin-bottom: 14px;
 }
 
+.honors-list {
+    margin: 0;
+    padding-left: 22px;
+}
+
+.honors-list li {
+    padding-left: 3px;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
 ul.list-unstyled {
     padding: 18px 20px;
     margin: 0;
